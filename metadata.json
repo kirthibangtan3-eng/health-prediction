@@ -1,0 +1,5 @@
+{
+  "name": "AI Disease Prediction System",
+  "description": "A modern AI-powered disease prediction application with symptom analysis and face scanning for severity assessment.",
+  "requestFramePermissions": ["camera"]
+}
